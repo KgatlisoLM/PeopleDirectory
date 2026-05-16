@@ -29,8 +29,7 @@ namespace PeopleDirectory.Services
 
             var message = new MimeMessage();
             message.From.Add(MailboxAddress.Parse(_configuration["Smtp:From"]));
-            //message.To.Add(MailboxAddress.Parse("mark@bluegrassdigital.com"));
-            message.To.Add(MailboxAddress.Parse("kgatliso.matema@outlook.com"));
+            message.To.Add(MailboxAddress.Parse("mark@bluegrassdigital.com"));
             message.Subject = subject;
             message.Body = new TextPart("plain") { Text = body };
 
